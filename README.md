@@ -11,9 +11,3 @@ Contenido:
 6. GridSearchCV y RandomizedSearchCV
 7. Ajuste del umbral de decisión
 
-## Cómo ejecutarlo
-```
-pip install scikit-learn pandas matplotlib scipy jupyter
-jupyter notebook Tarea_U2_S9.ipynb
-```
-También se puede abrir en Google Colab.
